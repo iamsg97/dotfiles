@@ -1,0 +1,17 @@
+{
+    "editor.fontSize": 17,
+    "workbench.colorTheme": "Afterglow Remastered",
+    "vim.smartRelativeLine": true,
+    "vim.leader": "<space>",
+    "vim.normalModeKeyBindingsNonRecursive": [
+        { "before": ["<C-d>"], "after": ["5", "j"] },
+        { "before": ["<C-u>"], "after": ["5", "k"] }
+    ],
+    "vim.visualModeKeyBindingsNonRecursive": [
+        { "before": ["<C-d>"], "after": ["5", "j"] },
+        { "before": ["<C-u>"], "after": ["5", "k"] }
+    ],
+    "editor.guides.indentation": false,
+    "workbench.activityBar.location": "hidden",
+    "editor.minimap.enabled": false
+}
