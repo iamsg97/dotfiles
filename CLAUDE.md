@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Personal dotfiles for **Pop!_OS / Ubuntu (apt)**, **Fedora (dnf)** and **macOS (Homebrew)**. Adapted from
 [cetanu/dotfiles](https://github.com/cetanu/dotfiles) for Linux package managers (not Homebrew) and the
-system terminal. Deliberately does **not** manage any editor (no Neovim, no Emacs — Emacs was removed at the user's request) or a
+system terminal. Tracks Vim and VS Code settings but no Neovim or Emacs (Emacs was removed at the user's request) and no
 file manager (no yazi); fish is
 installed and configured on macOS only — it installs CLI tools/toolchains and symlinks a handful of app configs. `README.md` is the
 authoritative, detailed reference — especially for the tmux keybindings and the Fedora/Ubuntu package-name
@@ -41,7 +41,7 @@ needed. Re-run `./setup.sh` after pulling changes that touch the tool-install st
 
 `tmux.conf` → `~/.tmux.conf` · `gitconfig` → `~/.gitconfig` ·
 `fish/config.fish` → `~/.config/fish/config.fish` · `bin/tmux-sessionizer` + `bin/tmux-cht.sh` → `~/.local/bin/` ·
-`tmux-sessionizer/tmux-sessionizer.conf` → `~/.config/tmux-sessionizer/` · `tmux-sessionizer/tmux-cht-*` → `~/.tmux-cht-*`. Ghostty is intentionally left on its built-in defaults (no tracked config). If you add a new config
+`tmux-sessionizer/tmux-sessionizer.conf` → `~/.config/tmux-sessionizer/` · `tmux-sessionizer/tmux-cht-*` → `~/.tmux-cht-*`. `vim/vimrc` → `~/.vimrc` · macOS only: `ghostty/config.ghostty` and `vscode/{settings,keybindings}.json` → their `~/Library/Application Support/` locations. If you add a new config
 file, wire up its symlink there or it won't be installed.
 
 ## Notes
@@ -52,7 +52,7 @@ file, wire up its symlink there or it won't be installed.
 - There is no build or test suite — this is a config repo. "Verifying" a change means running the
   relevant tool, or `bash -n setup.sh` for script edits.
 - Don't reintroduce Neovim/Emacs/yazi management here — that's an intentional simplification, not an
-  oversight. fish was re-added (macOS) at the user's request; anything further is a new feature.
+  oversight. Vim, VS Code and Ghostty configs are tracked at the user's request. fish was re-added (macOS) at the user's request; anything further is a new feature.
 - The user uses lazygit (installed by `setup.sh`) as their git TUI.
 - tmux follows ThePrimeagen's workflow: prefix `Ctrl + a`, `tmux-sessionizer` on `prefix f` / fish `Ctrl + f`.
   `bin/tmux-sessionizer` and `bin/tmux-cht.sh` are upstream copies — keep them close to upstream.

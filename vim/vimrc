@@ -1,0 +1,22 @@
+syntax on
+set tabstop=2
+set shiftwidth=2
+set expandtab
+set ai
+set number
+set hlsearch
+set ruler
+highlight Comment ctermfg=green
+
+set relativenumber
+set nolist
+
+" Ctrl-d / Ctrl-u move 5 lines (recursive)
+nmap <C-d> 5j
+nmap <C-u> 5k
+
+" Clear search highlight once a / or ? search is done, and after n / N
+cnoremap <expr> <CR> getcmdtype() =~# '[/?]' ? "\<CR>:nohlsearch\<CR>" : "\<CR>"
+nnoremap <silent> n n:nohlsearch<CR>
+nnoremap <silent> N N:nohlsearch<CR>
+nnoremap <silent> <Esc> :nohlsearch<CR>

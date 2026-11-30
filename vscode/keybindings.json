@@ -1,0 +1,114 @@
+// Place your key bindings in this file to override the defaults
+[
+  {
+    "key": "alt+shift+]",
+    "command": "editor.action.peekDefinition",
+    "when": "editorTextFocus && vim.active && vim.mode == 'Normal'",
+  },
+  {
+    "key": "cmd+]",
+    "command": "editor.action.revealDefinition",
+    "when": "editorTextFocus && vim.active && vim.mode == 'Normal'",
+  },
+  {
+    "key": "ctrl+cmd+o",
+    "command": "workbench.action.minimizeOtherGroups",
+    "when": "editorTextFocus && vim.active && vim.mode == 'Normal'",
+  },
+  {
+    "key": "alt+4",
+    "command": "workbench.action.debug.continue",
+    "when": "debugState == 'stopped'",
+  },
+  {
+    "key": "alt+1",
+    "command": "workbench.action.debug.stepInto",
+    "when": "debugState != 'inactive'",
+  },
+  {
+    "key": "alt+3",
+    "command": "workbench.action.debug.stepOut",
+    "when": "debugState == 'stopped'",
+  },
+  {
+    "key": "alt+2",
+    "command": "workbench.action.debug.stepOver",
+    "when": "debugState == 'stopped'",
+  },
+  {
+    "key": "shift+cmd+[",
+    "command": "-workbench.action.terminal.focusPrevious",
+    "when": "terminalFocus && terminalProcessSupported && !terminalEditorFocus",
+  },
+  {
+    "key": "shift+cmd+[",
+    "command": "-workbench.action.previousEditor",
+  },
+  {
+    "key": "shift+cmd+]",
+    "command": "workbench.action.navigateForward",
+  },
+  {
+    "key": "shift+cmd+[",
+    "command": "workbench.action.navigateBack",
+  },
+  {
+    "key": "ctrl+w =",
+    "command": "workbench.action.evenEditorWidths",
+  },
+  {
+    "key": "ctrl+w h",
+    "command": "workbench.action.focusRightGroup",
+  },
+  {
+    "key": "cmd+k cmd+right",
+    "command": "-workbench.action.focusRightGroup",
+  },
+  {
+    "key": "ctrl+w l",
+    "command": "workbench.action.focusLeftGroup",
+  },
+  {
+    "key": "cmd+k cmd+left",
+    "command": "-workbench.action.focusLeftGroup",
+  },
+  {
+    "key": "ctrl+w k",
+    "command": "workbench.action.focusAboveGroup",
+  },
+  {
+    "key": "cmd+k cmd+up",
+    "command": "-workbench.action.focusAboveGroup",
+  },
+  {
+    "key": "ctrl+w j",
+    "command": "workbench.action.focusBelowGroup",
+  },
+  {
+    "key": "cmd+k cmd+down",
+    "command": "-workbench.action.focusBelowGroup",
+  },
+  {
+    "key": "ctrl+w s",
+    "command": "workbench.action.splitEditorDown",
+  },
+  {
+    "key": "ctrl+w v",
+    "command": "workbench.action.splitEditor",
+  },
+  {
+    "key": "ctrl+cmd+r",
+    "command": "editor.action.goToReferences",
+    "when": "editorHasReferenceProvider && editorTextFocus && !inReferenceSearchEditor && !isInEmbeddedEditor",
+  },
+  {
+    "key": "shift+f12",
+    "command": "-editor.action.goToReferences",
+    "when": "editorHasReferenceProvider && editorTextFocus && !inReferenceSearchEditor && !isInEmbeddedEditor",
+  },
+  {
+    "key": "alt+f12",
+    "command": "-editor.action.peekDefinition",
+    "when": "editorHasDefinitionProvider && editorTextFocus && !inReferenceSearchEditor && !isInEmbeddedEditor",
+  },
+]

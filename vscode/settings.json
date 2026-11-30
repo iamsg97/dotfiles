@@ -1,17 +1,53 @@
 {
-    "editor.fontSize": 17,
-    "workbench.colorTheme": "Afterglow Remastered",
-    "vim.smartRelativeLine": true,
-    "vim.leader": "<space>",
-    "vim.normalModeKeyBindingsNonRecursive": [
-        { "before": ["<C-d>"], "after": ["5", "j"] },
-        { "before": ["<C-u>"], "after": ["5", "k"] }
-    ],
-    "vim.visualModeKeyBindingsNonRecursive": [
-        { "before": ["<C-d>"], "after": ["5", "j"] },
-        { "before": ["<C-u>"], "after": ["5", "k"] }
-    ],
-    "editor.guides.indentation": false,
-    "workbench.activityBar.location": "hidden",
-    "editor.minimap.enabled": false
+  // "workbench.colorTheme": "Visual Studio 2017 Dark - C++",
+  "editor.fontSize": 20,
+  // "editor.renderWhitespace": "all",
+  "editor.guides.indentation": false,
+  "vim.smartRelativeLine": true,
+  "vim.leader": "<space>",
+  "vim.normalModeKeyBindingsNonRecursive": [
+    { "before": ["<C-d>"], "after": ["5", "j"] },
+    { "before": ["<C-u>"], "after": ["5", "k"] },
+    {
+      "before": ["<C-w>", "="],
+      "commands": ["workbench.action.evenEditorWidths"],
+    },
+    {
+      "before": ["<C-w>", "h"],
+      "commands": ["workbench.action.focusLeftGroup"],
+    },
+    {
+      "before": ["<C-w>", "l"],
+      "commands": ["workbench.action.focusRightGroup"],
+    },
+  ],
+  "vim.visualModeKeyBindingsNonRecursive": [
+    { "before": ["<C-d>"], "after": ["5", "j"] },
+    { "before": ["<C-u>"], "after": ["5", "k"] },
+  ],
+  "workbench.sideBar.location": "right",
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "editor.formatOnSave": true,
+  "vim.hlsearch": true,
+  "editor.rulers": [90],
+  "search.smartCase": true,
+  "editor.lineNumbers": "relative",
+  "editor.suggestSelection": "first",
+  "terminal.integrated.scrollback": 10000,
+  "vim.textwidth": 90,
+  "window.autoDetectColorScheme": true,
+  "files.insertFinalNewline": true,
+  "editor.minimap.enabled": false,
+  "workbench.editor.enablePreview": false,
+  "window.openFoldersInNewWindow": "on",
+  "workbench.startupEditor": "none",
+  "workbench.preferredLightColorTheme": "Visual Studio 2017 Dark - C++",
+  "workbench.preferredDarkColorTheme": "Gruber Darker",
+  "git.blame.editorDecoration.enabled": true,
+  "workbench.activityBar.location": "hidden",
 }

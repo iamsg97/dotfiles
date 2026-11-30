@@ -35,6 +35,9 @@ Everything is idempotent — safe to re-run.
 | `setup.sh` | Installs every CLI tool/toolchain, then symlinks configs into place |
 | `fish/config.fish` | fish shell config (macOS): Homebrew, PATH, pyenv, fnm, pnpm, bun, zoxide — mirrors the `~/.zshrc` block |
 | `gitconfig` | `delta` pager/diff, rebase-on-pull, vim as editor |
+| `vim/vimrc` | Vim settings, linked to `~/.vimrc` |
+| `ghostty/config.ghostty` | Ghostty look and keybindings (macOS; uses the Iosevka font, not installed by `setup.sh`) |
+| `vscode/` | VS Code user `settings.json` and `keybindings.json` (macOS; extensions are not installed by `setup.sh`) |
 | `tmux.conf` | `Ctrl + a` prefix, fast escape-time + true color, vi copy mode, `\|`/`-` splits (current path), Ctrl+arrow/vi-style pane nav, Alt+arrow window switching, ThePrimeagen's sessionizer bindings |
 | `bin/tmux-sessionizer`, `bin/tmux-cht.sh` | [ThePrimeagen's](https://github.com/ThePrimeagen/tmux-sessionizer) project/session switcher and cheat.sh lookup, linked into `~/.local/bin` |
 | `bin/dotfiles-bitbucket-sync.fish`, `githooks/` | Mirrors `main` to [Bitbucket](https://bitbucket.org/iamsg97/dotfiles) after every commit/pull (for machines where GitHub is blocked) — see [Bitbucket mirror](#bitbucket-mirror) |
@@ -94,8 +97,8 @@ On a machine without GitHub access: `git clone git@ssh.bitbucket.org:iamsg97/dot
 
 ## Notable deviations from the reference repo
 
-- **No managed editor (no nvim/yazi/Emacs); fish only on macOS.** This repo deliberately stays out of editors
-  — it installs CLI tools and toolchains and gets out of the way. `setup.sh` appends a small guarded block
+- **Vim and VS Code settings only (no nvim/yazi/Emacs); fish only on macOS.** No editor is installed by this
+  repo; it only links their config files. `setup.sh` appends a small guarded block
   to `~/.bashrc` (rustup/pyenv/fnm/zoxide init) since those tools need to be sourced into an
   interactive shell to work; everything else that installs into `~/.local/bin` relies on that directory
   already being on `PATH` by default on Ubuntu/Fedora.

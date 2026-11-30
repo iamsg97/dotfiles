@@ -329,6 +329,13 @@ link "$DOTFILES/tmux-sessionizer/tmux-cht-languages" ~/.tmux-cht-languages
 link "$DOTFILES/tmux-sessionizer/tmux-cht-command" ~/.tmux-cht-command
 link "$DOTFILES/gitconfig" ~/.gitconfig
 link "$DOTFILES/fish/config.fish" ~/.config/fish/config.fish
+link "$DOTFILES/vim/vimrc" ~/.vimrc
+if [[ $DISTRO_FAMILY == macos ]]; then
+    APP_SUPPORT="$HOME/Library/Application Support"
+    link "$DOTFILES/ghostty/config.ghostty" "$APP_SUPPORT/com.mitchellh.ghostty/config.ghostty"
+    link "$DOTFILES/vscode/settings.json" "$APP_SUPPORT/Code/User/settings.json"
+    link "$DOTFILES/vscode/keybindings.json" "$APP_SUPPORT/Code/User/keybindings.json"
+fi
 echo "==> Configs linked"
 
 # Tracked git hooks: mirror main to Bitbucket after every commit/pull (bin/dotfiles-bitbucket-sync.fish).
