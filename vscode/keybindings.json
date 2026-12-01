@@ -58,7 +58,7 @@
   },
   {
     "key": "ctrl+w h",
-    "command": "workbench.action.focusRightGroup",
+    "command": "workbench.action.focusLeftGroup",
   },
   {
     "key": "cmd+k cmd+right",
@@ -66,7 +66,7 @@
   },
   {
     "key": "ctrl+w l",
-    "command": "workbench.action.focusLeftGroup",
+    "command": "workbench.action.focusRightGroup",
   },
   {
     "key": "cmd+k cmd+left",
